@@ -50,7 +50,6 @@ The number of nodes in the tree is in the range [1, 104].
      */
     class _543_DiameterOfaBinaryTree
     {
-<<<<<<< HEAD
         //The diamter is the length of the longest path between any two nodes in the tree,
         //Length is counted in edges
         /*
@@ -72,48 +71,7 @@ The number of nodes in the tree is in the range [1, 104].
         two things to understand is that  A path foes Up, then down
 
          */
-        private int diameter = 0; //Best path found anywhere so far
-
-        public int DiameterOfBinaryTree(TreeNode root)
-        {
-            diameter = 0;
-            Height(root);
-            return diameter;
-        }
-
-        private int Height(TreeNode node)
-=======
-
-        //Solution without Using a field
-        public int DiameterOfBinaryTree(TreeNode root)
-        {
-            int diameter = 0;
-            Height(root,  ref diameter);
-            return diameter;
-        }
-
-        private int Height(TreeNode node, ref int diameter)
->>>>>>> 2b4a86eadb01ec9cdc41b64d6252ae7f0427ae82
-        {
-            if (node == null)
-            {
-                return 0;
-            }
-
-<<<<<<< HEAD
-            int leftHeight = Height(node.Left);
-            int rightHeight = Height(node.Right);
-
-            diameter = Math.Max(diameter, leftHeight + rightHeight);
-            return 1 + Math.Max(leftHeight, rightHeight);
-=======
-            int left = Height(node.Left, ref diameter);
-            int right = Height(node.Left, ref diameter);
-
-            diameter = Math.Max(diameter, left + right);
-            return 1 + Math.Max(left, right);
->>>>>>> 2b4a86eadb01ec9cdc41b64d6252ae7f0427ae82
-        }
+  
     }
 
     public class  WithField_543_DiameterofBinaryTree
