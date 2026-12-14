@@ -54,7 +54,6 @@ s and t consist of uppercase and lowercase English letters.
     public class _76_Minimum_Window_Substring
     {
 
-<<<<<<< HEAD
         public string MinWindow(string s, string t)
         {
             //Check  if t is longer tan s, no window of s can posibbly contain all of t

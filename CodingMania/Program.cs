@@ -1,5 +1,6 @@
 ﻿using CodingMania.GregHoggVideos;
 using CodingMania.GregHoggVideos.Binary_TRee;
+using CodingMania.GregHoggVideos.RecursiveBacktracking;
 using CodingMania.LeetCodeQuestions;
 using CodingMania.LeetCodeQuestions.Array.Easy;
 using CodingMania.LeetCodeQuestions.BinaryTreeQuestions.PlayingWithBinaryTree;
@@ -103,11 +104,11 @@ namespace CodingMania
             // var result2 = testFlow.FindClosestNumber(nums1);
             // Console.WriteLine(result2);
 
-            Core_Binary_Tree_Explanation testFlow = new Core_Binary_Tree_Explanation();
+            //Core_Binary_Tree_Explanation testFlow = new Core_Binary_Tree_Explanation();
 
-            var createdTree = testFlow.CreateTree();
-            Console.WriteLine("Console Writeline test Pre_Order _Flow");
-            testFlow.PreOrder(createdTree);
+            //var createdTree = testFlow.CreateTree();
+            //Console.WriteLine("Console Writeline test Pre_Order _Flow");
+            //testFlow.PreOrder(createdTree);
 
 
 
@@ -118,14 +119,19 @@ namespace CodingMania
 
 
             //Console.WriteLine("Console Writeline test Post_Order _Flow");
-            //testFlow.PostOrder(createdTree);
+            //testFlow.PostOrder(createdTree);\
+
+            _46_Permutations backDemoe = new _46_Permutations();
+            backDemoe.BackTrackWithExplanation(new[] { 1, 2, 3 }, 0, "");
 
 
 
 
 
 
-        
+
+
+
         }
 
     }
